@@ -2,4 +2,4 @@
 
 Here, I'd like to document my journey to container land using only freely available tools.
 
-My aim is building leight-weight Kubernetes clusters using amd64 and arm cpus.
+My aim is building lightweight Kubernetes clusters using amd64 and arm cpus.
