@@ -1,0 +1,1 @@
+# cluster02: Howto run the Mosquitto broker in Kubernetes
