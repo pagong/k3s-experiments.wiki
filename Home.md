@@ -9,5 +9,8 @@ My aim is building lightweight Kubernetes clusters using amd64 and arm cpus.
 ## 02 mosquitto
 [Recipes](https://github.com/pagong/k3s-experiments/wiki/cluster02:-run-a-MQTT-broker-in-k3s) for installing [Mosquitto](https://github.com/eclipse/mosquitto/tree/master/docker/1.6) on [k3OS](https://github.com/rancher/k3os/releases/tag/v0.2.1).
 
-1. run a standalone MQTT broker for experiments with ESP8266 chips
+1. run a standalone MQTT broker for experiments with **smart devices** \
+   (e.g. ESP8266 chips, IOT gadgets, ...)
 2. create a **home cloud**, using mosquitto, node-red and home-assistant
+
+## 03 nextcloud
