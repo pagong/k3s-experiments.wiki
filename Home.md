@@ -13,4 +13,5 @@ My aim is building lightweight Kubernetes clusters using amd64 and arm cpus.
    (e.g. ESP8266 chips, IOT gadgets, ...)
 2. create a **home cloud**, using mosquitto, node-red and home-assistant
 
-## 03 nextcloud
+## 04 dokuwiki
+## 05 nextcloud
