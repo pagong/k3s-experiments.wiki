@@ -1,1 +1,0 @@
-# cluster01: Management of Kubernetes clusters with Rancher 2.2
