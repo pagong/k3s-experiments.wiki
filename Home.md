@@ -18,7 +18,7 @@ For me, both are the ideal tools to learn about Kubernetes and containerized app
 2. create a **home cloud**, using mosquitto, node-red and home-assistant
 
 ## 03 jitsi-meet
-[Recipes](https://github.com/pagong/k3s-experiments/wiki/cluster03:-run-Jitsi-Meet-in-k3s) for installing the video conference system [Jitsi Meet](https://github.com/jitsi/docker-jitsi-meet/tree/master/examples/kubernetes) on [k3OS](https://github.com/rancher/k3os/releases/tag/v0.9.1).
+[Recipes](https://github.com/pagong/k3s-experiments/wiki/cluster03:-run-video-conf-system-Jitsi-Meet-on-k3os) for installing the video conference system [Jitsi Meet](https://github.com/jitsi/docker-jitsi-meet/tree/master/examples/kubernetes) on [k3OS](https://github.com/rancher/k3os/releases/tag/v0.9.1).
 
 ## 04 dokuwiki
 
