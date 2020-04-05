@@ -2,7 +2,7 @@
 
 ## outline:
 1. install k3os v0.9.1
-2. install docker-jitsi-meet container
+2. install docker-jitsi-meet containers
 
 ### See also:
 https://github.com/pagong/jitsi-meet-on-k3os
