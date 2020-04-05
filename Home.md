@@ -51,7 +51,7 @@ on [k3OS](https://github.com/rancher/k3os/releases/tag/v0.9.1).
 
 
 ## 07 nextcloud
-[Recipes](https://github.com/pagong/k3s-experiments/wiki/cluster07:-run-private-cloud-Nextcloud-on-k3os)
+[Recipes](https://github.com/pagong/k3s-experiments/wiki/cluster07:-run-your-own-private-Nextcloud-on-k3os)
 for installing the self-hosted private cloud [Nextcloud](https://nextcloud.com/athome/)
 on [k3OS](https://github.com/rancher/k3os/releases/tag/v0.9.1).
 
