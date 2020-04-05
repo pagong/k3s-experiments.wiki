@@ -4,3 +4,5 @@
 1. install k3os v0.9.1
 2. install [Harbor](https://github.com/goharbor/harbor-helm) helm chart
 
+### See also:
+https://ruzickap.github.io/k8s-harbor/
