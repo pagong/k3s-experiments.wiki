@@ -5,4 +5,6 @@
 2. install [Harbor](https://github.com/goharbor/harbor-helm) helm chart
 
 ### See also:
-https://ruzickap.github.io/k8s-harbor/
+* https://github.com/bitnami/charts/tree/master/bitnami/harbor
+
+* https://ruzickap.github.io/k8s-harbor/
