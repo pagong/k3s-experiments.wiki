@@ -2,5 +2,5 @@
 
 ## outline:
 1. install k3os v0.9.1
-2. install cert-manager 0.9.1 (or 0.12.0 ??)
+2. install cert-manager 0.12.0 (or newer ??)
 3. install rancher 2.4.2
