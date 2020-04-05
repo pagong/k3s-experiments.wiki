@@ -39,7 +39,7 @@ on [k3OS](https://github.com/rancher/k3os/releases/tag/v0.9.1).
 
 
 ## 05 netbox
-[Recipes](https://github.com/pagong/k3s-experiments/wiki/cluster05:-run-IPAM-and DCIM-tool-NetBox-on-k3os)
+[Recipes](https://github.com/pagong/k3s-experiments/wiki/cluster05:-run-IPAM-and-DCIM-tool-NetBox-on-k3os)
 for installing the IPAM and DCIM management tool [NetBox](https://github.com/netbox-community/netbox)
 on [k3OS](https://github.com/rancher/k3os/releases/tag/v0.9.1).
 
