@@ -26,3 +26,5 @@ For me, both are the ideal tools to learn about Kubernetes and containerized app
 ## 05 dokuwiki
 
 ## 06 nextcloud
+
+## 07 netbox
