@@ -2,11 +2,10 @@
 
 ## outline:
 1. install k3os v0.9.1
-2. install [Dokuwiki](https://github.com/bitnami/charts/) helm chart
+2. install [Dokuwiki](https://github.com/bitnami/charts/tree/master/bitnami/dokuwiki) helm chart
 
 ### See also:
 * https://github.com/helm/charts/tree/master/stable/dokuwiki
+* https://github.com/bitnami/charts/
 
-* https://www.dokuwiki.org/dokuwiki
 * https://www.dokuwiki.org/teams:serversetup
-
