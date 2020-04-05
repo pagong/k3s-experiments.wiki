@@ -1,4 +1,4 @@
-# cluster04: Howto run the cloud native registry Harbor in Kubernetes
+# cluster04: Howto run the container image registry Harbor in Kubernetes
 
 ## outline:
 1. install k3os v0.9.1
