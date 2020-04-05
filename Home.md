@@ -20,6 +20,9 @@ For me, both are the ideal tools to learn about Kubernetes and containerized app
 ## 03 jitsi-meet
 [Recipes](https://github.com/pagong/k3s-experiments/wiki/cluster03:-run-video-conf-system-Jitsi-Meet-on-k3os) for installing the video conference system [Jitsi Meet](https://github.com/jitsi/docker-jitsi-meet/tree/master/examples/kubernetes) on [k3OS](https://github.com/rancher/k3os/releases/tag/v0.9.1).
 
-## 04 dokuwiki
+## 04 harbor
+[Recipes](https://github.com/pagong/k3s-experiments/wiki/cluster04:-run-registry-Harbor-on-k3os) for installing the cloud native registry [Harbor](https://github.com/goharbor/harbor) on [k3OS](https://github.com/rancher/k3os/releases/tag/v0.9.1).
 
-## 05 nextcloud
+## 05 dokuwiki
+
+## 06 nextcloud
