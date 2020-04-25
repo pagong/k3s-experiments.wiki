@@ -12,14 +12,14 @@ For me, both are the ideal tools to learn about Kubernetes and containerized app
 
 ## 01 rancher2
 [Recipes](https://github.com/pagong/k3s-experiments/wiki/cluster01:-manage-k8s-clusters-with-Rancher-2.4)
-for installing the [Rancher 2.4](https://github.com/rancher/rancher/releases/tag/v2.4.2) cluster management application
-on [k3OS](https://github.com/rancher/k3os/releases/tag/v0.9.1).
+for installing the [Rancher 2.4][2] cluster management application.
+on [k3OS][1].
 
 
 ## 02 mosquitto
 [Recipes](https://github.com/pagong/k3s-experiments/wiki/cluster02:-run-a-MQTT-broker-in-k3s)
 for installing the MQTT broker [Mosquitto](https://github.com/eclipse/mosquitto/tree/master/docker/1.6)
-on [k3OS](https://github.com/rancher/k3os/releases/tag/v0.9.1).
+on [k3OS][1].
 
 1. run a standalone MQTT broker for experiments with **smart devices** \
    (e.g. ESP8266 chips, IOT gadgets, ...)
@@ -29,7 +29,7 @@ on [k3OS](https://github.com/rancher/k3os/releases/tag/v0.9.1).
 ## 03 jitsi-meet
 [Recipes](https://github.com/pagong/k3s-experiments/wiki/cluster03:-run-video-conf-system-Jitsi-Meet-on-k3os)
 for installing the video conference system [Jitsi Meet](https://github.com/jitsi/docker-jitsi-meet/tree/master/examples/kubernetes)
-on [k3OS](https://github.com/rancher/k3os/releases/tag/v0.9.1).
+on [k3OS][1].
 
 
 ## 04 harbor
@@ -41,18 +41,20 @@ on [k3OS](https://github.com/rancher/k3os/releases/tag/v0.9.1).
 ## 05 netbox
 [Recipes](https://github.com/pagong/k3s-experiments/wiki/cluster05:-run-IPAM-and-DCIM-tool-NetBox-on-k3os)
 for installing the IPAM and DCIM management tool [NetBox](https://github.com/netbox-community/netbox)
-on [k3OS](https://github.com/rancher/k3os/releases/tag/v0.9.1).
+on [k3OS][1].
 
 
 ## 06 dokuwiki
 [Recipes](https://github.com/pagong/k3s-experiments/wiki/cluster06:-run-personal-blog-DokuWiki-on-k3os)
 for installing the lean blogging and documentation tool [DokuWiki](https://www.dokuwiki.org/dokuwiki)
-on [k3OS](https://github.com/rancher/k3os/releases/tag/v0.9.1).
+on [k3OS][1].
 
 
 ## 07 nextcloud
 [Recipes](https://github.com/pagong/k3s-experiments/wiki/cluster07:-run-your-own-private-Nextcloud-on-k3os)
 for installing the self-hosted private cloud [Nextcloud](https://nextcloud.com/athome/)
-on [k3OS](https://github.com/rancher/k3os/releases/tag/v0.9.1).
+on [k3OS][1].
 
+[1]: https://github.com/rancher/k3os/releases/tag/v0.10.0
+[2]: https://github.com/rancher/rancher/releases/tag/v2.4.2
 
