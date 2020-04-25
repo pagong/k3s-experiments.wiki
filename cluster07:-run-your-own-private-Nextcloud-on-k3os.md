@@ -1,7 +1,7 @@
 # cluster07: Howto run a self-hosted private Nextcloud in Kubernetes
 
 ## outline:
-1. install k3os v0.9.1
+1. install k3os v0.10.0
 2. install [Nextcloud](https://github.com/helm/charts/tree/master/stable/nextcloud) helm chart
 
 ### See also:
